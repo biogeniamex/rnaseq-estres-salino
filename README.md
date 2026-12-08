@@ -35,3 +35,11 @@ bash scripts/02_recorte.sh
 ## Responsable: BioGenIA
 
 ## Datos crudos: Depósito en SRA pendiente 
+
+## Datos
+
+Los FASTQ crudos no se incluyen en este repositorio, se depositarán en SRA.
+
+## Licencia 
+
+MIT. Ver LICENSE.
