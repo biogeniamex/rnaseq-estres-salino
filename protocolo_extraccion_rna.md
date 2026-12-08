@@ -27,6 +27,7 @@ Tejido: plántulas completas de *Arabidopsis thaliana*, 100 mg por muestra.
 11. Secar la pastilla al aire de 5 a 10 min, sin dejar que se seque por completo.
 12. Resuspender en 40 µL de agua libre de RNasas.
 13. Tratar con DNasa I según las instrucciones del fabricante.
+14. Almacenar el RNA a -80 °C
 
 ## Control de calidad del RNA
 
