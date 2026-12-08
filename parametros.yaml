@@ -6,7 +6,7 @@ genoma_referencia: TAIR10
 anotacion: Araport11
 
 # Recorte de lecturas con fastp
-calidad_minima: 20          # Phred por base
+calidad_minima: 30          # Phred por base
 longitud_minima: 50         # pb después del recorte
 adaptador: AGATCGGAAGAGC    # Illumina TruSeq
 
