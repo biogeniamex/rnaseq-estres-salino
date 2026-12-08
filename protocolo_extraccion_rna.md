@@ -25,7 +25,7 @@ Tejido: plántulas completas de *Arabidopsis thaliana*, 100 mg por muestra.
 9. Lavar la pastilla con 1 mL de etanol al 75 %.
 10. Centrifugar a 7 500 × g durante 5 min a 4 °C y descartar el etanol.
 11. Secar la pastilla al aire de 5 a 10 min, sin dejar que se seque por completo.
-12. Resuspender en 30 µL de agua libre de RNasas.
+12. Resuspender en 40 µL de agua libre de RNasas.
 13. Tratar con DNasa I según las instrucciones del fabricante.
 
 ## Control de calidad del RNA
