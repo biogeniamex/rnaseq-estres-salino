@@ -32,3 +32,4 @@ Requiere FastQC, MultiQC y fastp.
 bash scripts/01_qc.sh
 bash scripts/02_recorte.sh
 ```
+## Responsable: BioGenIA
