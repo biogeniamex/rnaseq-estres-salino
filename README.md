@@ -33,3 +33,5 @@ bash scripts/01_qc.sh
 bash scripts/02_recorte.sh
 ```
 ## Responsable: BioGenIA
+
+## Datos crudos: Depósito en SRA pendiente 
