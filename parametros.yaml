@@ -7,7 +7,7 @@ anotacion: Araport11
 
 # Recorte de lecturas con fastp
 calidad_minima: 20          # Phred por base
-longitud_minima: 36         # pb después del recorte
+longitud_minima: 50         # pb después del recorte
 adaptador: AGATCGGAAGAGC    # Illumina TruSeq
 
 # Filtrado de genes antes de la expresión diferencial
