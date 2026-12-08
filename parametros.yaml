@@ -1,0 +1,14 @@
+# Parámetros del análisis. Los scripts leen sus valores de este archivo.
+
+proyecto: rnaseq-estres-salino
+organismo: Arabidopsis thaliana
+genoma_referencia: TAIR10
+anotacion: Araport11
+
+# Recorte de lecturas con fastp
+calidad_minima: 20          # Phred por base
+longitud_minima: 36         # pb después del recorte
+adaptador: AGATCGGAAGAGC    # Illumina TruSeq
+
+# Filtrado de genes antes de la expresión diferencial
+lecturas_minimas_por_gen: 10

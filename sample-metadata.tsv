@@ -1,0 +1,7 @@
+muestra	condicion	replica	lote_extraccion	fecha_extraccion	RIN	archivo_R1	archivo_R2
+ctrl_1	control	1	L1	2026-09-08	8.6	ctrl_1_R1.fastq.gz	ctrl_1_R2.fastq.gz
+ctrl_2	control	2	L1	2026-09-08	8.9	ctrl_2_R1.fastq.gz	ctrl_2_R2.fastq.gz
+ctrl_3	control	3	L2	2026-09-10	8.2	ctrl_3_R1.fastq.gz	ctrl_3_R2.fastq.gz
+sal_1	NaCl_150mM	1	L1	2026-09-08	7.9	sal_1_R1.fastq.gz	sal_1_R2.fastq.gz
+sal_2	NaCl_150mM	2	L2	2026-09-10	8.4	sal_2_R1.fastq.gz	sal_2_R2.fastq.gz
+sal_3	NaCl_150mM	3	L2	2026-09-10	7.6	sal_3_R1.fastq.gz	sal_3_R2.fastq.gz
