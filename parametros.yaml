@@ -11,4 +11,4 @@ longitud_minima: 36         # pb después del recorte
 adaptador: AGATCGGAAGAGC    # Illumina TruSeq
 
 # Filtrado de genes antes de la expresión diferencial
-lecturas_minimas_por_gen: 5
+lecturas_minimas_por_gen: 10
